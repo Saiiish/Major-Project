@@ -1,0 +1,4 @@
+Paste your Google AI Studio Gemini API key on the next line (single line, no quotes).
+Rename this file to: gemini-api-key.local.txt
+
+YOUR_KEY_HERE

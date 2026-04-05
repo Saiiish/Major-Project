@@ -33,6 +33,10 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# Gemini key file (paste key here; also supports GEMINI_API_KEY in .env.local)
+config/gemini-api-key.local.txt
+gemini-api-key.local.txt
+
 # vercel
 .vercel
 

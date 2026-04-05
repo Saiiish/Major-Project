@@ -1,0 +1,14 @@
+{
+  "modelId": "logistic-audit-v1",
+  "description": "Logistic regression on 6 handcrafted features from cloud-style audit logs. Replace weights after offline training (e.g. scikit-learn) — keep feature order identical to mlFeatures.ts.",
+  "featureNames": [
+    "zLatencyNorm",
+    "criticalSeverity",
+    "failureWithError",
+    "rareServiceAction",
+    "identityOrPolicyRiskToken",
+    "logLatencyNorm"
+  ],
+  "weights": [1.15, 1.45, 0.95, 0.65, 2.05, 0.28],
+  "bias": -1.48
+}
